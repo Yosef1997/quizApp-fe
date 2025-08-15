@@ -1,9 +1,11 @@
 import Footer from '@/components/Footer'
+import Header from '@/components/Header'
 
 export default function Template({ children }: { children: React.ReactNode }) {
   return (
-    <div className='min-h-screen p-8 pb-20 gap-16 sm:p-20'>
-      {children}
+    <div className='min-h-screen flex flex-col bg-background'>
+      <Header />
+      <div className='flex-1'>{children}</div>
       <Footer />
     </div>
   )

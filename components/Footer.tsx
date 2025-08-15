@@ -38,7 +38,7 @@ const Footer = () => {
   }
 
   return (
-    <div className='fixed bottom-8 right-0 left-0 grid grid-cols-4'>
+    <div className='md:py-8 py-4 sm:py-2 grid grid-cols-4'>
       {menus.map((e) => {
         const isActive = activeMenu === e.link
         return (
@@ -52,7 +52,7 @@ const Footer = () => {
               {e.icon}
             </div>
             <p
-              className={`${
+              className={`text-xs md:text-lg ${
                 isActive ? 'text-blue font-bold' : 'text-dark-grey'
               }`}
             >
