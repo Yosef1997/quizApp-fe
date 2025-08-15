@@ -1,3 +1,11 @@
+import Hero from './_components/Hero'
+import SelectCategory from './_components/SelectCategory'
+
 export default function Home() {
-  return <div>Home</div>
+  return (
+    <div>
+      <Hero />
+      <SelectCategory />
+    </div>
+  )
 }

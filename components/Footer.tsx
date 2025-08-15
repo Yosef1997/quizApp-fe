@@ -38,7 +38,7 @@ const Footer = () => {
   }
 
   return (
-    <div className='md:py-8 py-4 sm:py-2 grid grid-cols-4'>
+    <div className='sticky bottom-0 bg-white md:py-8 py-4 sm:py-2 grid grid-cols-4'>
       {menus.map((e) => {
         const isActive = activeMenu === e.link
         return (
