@@ -27,8 +27,8 @@ const CategoryCard: React.FC<Category> = ({
       className='bg-white flex flex-col items-center py-4 md:py-6 rounded-md h-fit'
     >
       <div className={`${bg} ${text} rounded-md p-3`}>{icon}</div>
-      <p className='text-black font-bold text-lg'>{label}</p>
-      <p className='text-dark-grey text-md'>{description}</p>
+      <p className='text-black font-bold text-sm md:text-lg'>{label}</p>
+      <p className='text-dark-grey text-xs md:text-md'>{description}</p>
     </Button>
   )
 }
