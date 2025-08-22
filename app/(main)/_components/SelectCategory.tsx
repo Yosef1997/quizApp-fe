@@ -2,7 +2,7 @@ import CategoryCard from '@/components/CategoryCard'
 import { Button } from '@/components/ui/button'
 import { Dices, Globe, FlaskConical, Landmark, Volleyball } from 'lucide-react'
 
-const categories = [
+export const categories = [
   {
     icon: <Globe />,
     label: 'Geography',
